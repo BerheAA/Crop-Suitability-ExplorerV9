@@ -1,0 +1,10 @@
+✅ V3 FULL logic, NO data/ folder.
+
+Keep these CSVs in the SAME folder as app.py:
+  - rainfall_chirps_mean_1990_2020_crop_yield.csv
+  - gleam_total_et_apr_sep_1990_2020.csv
+  - era5land_t2m_apr_sep_by_point.csv
+
+Run:
+  pip install -r requirements.txt
+  streamlit run app.py
